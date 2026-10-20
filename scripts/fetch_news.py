@@ -54,7 +54,6 @@ CHANNEL_LABELS = {
     "gold":   "黄金",
     "nasdaq": "美股",
     "ashare": "A股",
-    "retail": "美团",
 }
 
 # ─── 搜索主题（关键词 → 渠道归类）────────────────────────────────────────────
@@ -71,9 +70,6 @@ SEARCH_TOPICS = [
     {"keyword": "光伏",   "channel": "ashare", "label": "A股"},
     {"keyword": "有色金属", "channel": "ashare", "label": "A股"},
     {"keyword": "机器人", "channel": "ashare", "label": "A股"},
-    # 美团/零售
-    {"keyword": "美团",   "channel": "retail", "label": "美团"},
-    {"keyword": "即时零售", "channel": "retail", "label": "美团"},
 ]
 
 # ─── 利多/利空关键词 ─────────────────────────────────────────────────────────
@@ -100,7 +96,6 @@ def _classify_channel(title: str, content: str) -> str:
         "gold": ["黄金", "金价", "伦敦金", "COMEX", "贵金属", "白银", "避险", "央行购金"],
         "nasdaq": ["纳斯达克", "纳指", "标普", "美股", "美联储", "FOMC", "加息", "降息", "芯片", "半导体", "英伟达", "AMD", "科技股", "道指"],
         "ashare": ["A股", "沪深", "创业板", "科创板", "光伏", "新能源", "有色金属", "铜价", "人工智能", "机器人", "算力", "数据中心"],
-        "retail": ["美团", "外卖", "即时零售", "闪购", "本地生活", "配送", "骑手", "餐饮"],
     }
     text = title + " " + content
     scores = {}
@@ -207,7 +202,7 @@ def fetch_topic_news() -> list:
             sentiment = _classify_sentiment(title, content)
 
             # 构建 impact 字段
-            impact = {"gold": "中性", "ashare": "中性", "nasdaq": "中性", "retail": "中性"}
+            impact = {"gold": "中性", "ashare": "中性", "nasdaq": "中性"}
             impact[actual_channel] = sentiment
 
             # 分类标签
@@ -277,7 +272,7 @@ def fetch_cctv_news() -> list:
 
             ch = _classify_channel(title, content)
             sentiment = _classify_sentiment(title, content)
-            impact = {"gold": "中性", "ashare": "中性", "nasdaq": "中性", "retail": "中性"}
+            impact = {"gold": "中性", "ashare": "中性", "nasdaq": "中性"}
             impact[ch] = sentiment
 
             ch_label = CHANNEL_LABELS.get(ch, "")

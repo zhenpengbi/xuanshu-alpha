@@ -150,7 +150,7 @@ def _build_sample_items(period_label: str) -> list:
             "title": f"【{period_label}测试条目】build_news_json.py dry-run 写入验证",
             "summary": "此条目由 dry-run 模式生成，可安全删除。",
             "source": "build_news_json/test",
-            "impact": {"gold": "中性", "ashare": "中性", "nasdaq": "中性", "retail": "中性"},
+            "impact": {"gold": "中性", "ashare": "中性", "nasdaq": "中性"},
             "reason": "测试条目，不代表真实影响判断。",
         }
     ]
