@@ -29,6 +29,7 @@ import re
 import sys
 import time
 import argparse
+import hashlib
 from datetime import date, datetime, timedelta, timezone
 try:
     from zoneinfo import ZoneInfo
@@ -315,9 +316,81 @@ def merge_and_dedup(topic_items: list, cctv_items: list) -> list:
     return merged
 
 
+def fetch_lingtai_news(period: str) -> list:
+    """灵台通道(2026-10-21, #48): 拉灵台「金融投研」Tab 的玄枢导出口。
+
+    灵台做唯一新闻引擎(架构反转决策), 本通道带 LLM 品类/方向打标, 质量高于本地 akshare;
+    灵台不可达时自动回退 akshare 旧通道(此函数返回 [], 不抛错)。
+
+    鉴权: HMAC 签名(sessionHmacKey, 同灵台行业快照通道), key 从灵台 data/auth_config.json 读;
+    灵台根目录默认 ../lingtai-workbench(相对玄枢仓库), 可用 LINGTAI_ROOT 环境变量覆盖。
+    """
+    import hmac as _hmac
+    import urllib.request as _ur
+
+    lingtai_root = os.environ.get(
+        "LINGTAI_ROOT",
+        os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "..", "lingtai-workbench"),
+    )
+    auth_cfg_path = os.path.join(lingtai_root, "data", "auth_config.json")
+    try:
+        with open(auth_cfg_path, encoding="utf-8") as f:
+            key = (json.load(f).get("sessionHmacKey") or "").encode()
+    except Exception as e:
+        print(f"  ⚠️  灵台通道跳过: 读不到 {auth_cfg_path} ({e})")
+        return []
+    if not key:
+        print("  ⚠️  灵台通道跳过: auth_config.json 无 sessionHmacKey")
+        return []
+
+    base = os.environ.get("LINGTAI_BASE", "https://plus-fd451ced-14b3-4820-9404-9982fec8fed3.database.sankuai.com")
+    ts = str(int(time.time()))
+    sig = _hmac.new(key, ("industry-snapshot:" + ts).encode(), hashlib.sha256).hexdigest()
+    url = "%s/api/industry/finance?format=xuanshu&t=%s&sig=%s" % (base, ts, sig)
+    try:
+        req = _ur.Request(url, headers={"User-Agent": "xuanshu-fetch/1.0"})
+        with _ur.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        print(f"  ⚠️  灵台通道不可达, 回退本地抓取: {e}")
+        return []
+
+    section = data.get(period) or []
+    period_label = "早报" if period == "morning" else "晚报"
+    items = []
+    for rec in section:
+        title = str(rec.get("title") or "").strip()
+        if not title:
+            continue
+        channels = [c for c in (rec.get("channels") or []) if c in ("gold", "ashare", "nasdaq", "fund", "macro")]
+        main_channel = channels[0] if channels else "ashare"
+        ch_label = CHANNEL_LABELS.get(main_channel, "")
+        impact_val = rec.get("impact") or "中性"
+        impact = {"gold": "中性", "ashare": "中性", "nasdaq": "中性"}
+        for c in channels:
+            impact[c] = impact_val
+        summary = str(rec.get("summary") or rec.get("insight") or "").strip()
+        reason = str(rec.get("insight") or "").strip() or summary[:40]
+        items.append({
+            "time": f"{period_label} · {ch_label}",
+            "title": title,
+            "summary": summary[:80],
+            "source": str(rec.get("source") or "灵台·金融投研"),
+            "impact": impact,
+            "reason": reason[:60],
+            "_pub_time": str(rec.get("publishedAt") or ""),
+        })
+    items.sort(key=lambda x: x.get("_pub_time", ""), reverse=True)
+    for it in items:
+        it.pop("_pub_time", None)
+    print(f"  ✅ 灵台通道: {len(items)} 条({period_label})")
+    return items
+
+
 def fetch_all_news(period: str = None) -> list:
     """
     抓取全部新闻并返回合并去重后的 items 列表。
+    v12(#48): 灵台通道优先(带 LLM 打标), akshare 旧通道兜底补量。
     """
     if period is None:
         period = "morning" if _beijing_now().hour < 13 else "evening"
@@ -326,23 +399,30 @@ def fetch_all_news(period: str = None) -> list:
     print(f"\n📡 玄枢Alpha 新闻抓取 — {period_label}")
     print("=" * 50)
 
-    # 1. 主题关键词新闻
-    print("\n[1/2] 搜索主题新闻（东方财富关键词搜索）...")
-    topic_items = fetch_topic_news()
-    print(f"  ✅ 抓取到 {len(topic_items)} 条主题新闻")
+    # 1. 灵台通道(优先)
+    print("\n[1/3] 拉取灵台「金融投研」导出口...")
+    lingtai_items = fetch_lingtai_news(period)
+    lingtai_keys = {re.sub(r'[\d\-—_]+', '', it["title"]).strip() for it in lingtai_items}
+    print(f"  ✅ 灵台: {len(lingtai_items)} 条")
 
-    # 2. 新闻联播
-    print("\n[2/2] 抓取新闻联播（CCTV）...")
+    # 2. 本地主题关键词新闻(补量/兜底)
+    print("\n[2/3] 搜索主题新闻（东方财富关键词搜索）...")
+    topic_items = [it for it in fetch_topic_news()
+                   if re.sub(r'[\d\-—_]+', '', it["title"]).strip() not in lingtai_keys]
+    print(f"  ✅ 抓取到 {len(topic_items)} 条主题新闻(灵台去重后)")
+
+    # 3. 新闻联播
+    print("\n[3/3] 抓取新闻联播（CCTV）...")
     cctv_items = fetch_cctv_news()
     print(f"  ✅ 抓取到 {len(cctv_items)} 条相关联播")
 
-    # 3. 合并去重
-    items = merge_and_dedup(topic_items, cctv_items)
+    # 4. 合并: 灵台在前(优先), akshare 结果补充
+    items = lingtai_items + merge_and_dedup(topic_items, cctv_items)
 
-    # 4. 限制条数（最多 12 条）
+    # 5. 限制条数（最多 12 条）
     items = items[:12]
 
-    print(f"\n📊 合计：{len(items)} 条新闻（去重后，最多 12 条）")
+    print(f"\n📊 合计：{len(items)} 条新闻（灵台 {len(lingtai_items[:12])} + 本地补充，最多 12 条）")
 
     return items
 
