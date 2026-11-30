@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "portfolio_risk": {
-    "volatility": 26.91,
+    "volatility": 26.96,
     "volatility_note": "加权日收益率实算",
     "drawdown": 39.85,
-    "sharpe": -0.71,
+    "sharpe": -0.72,
     "risk_level": "高"
   },
   "concentration": {
@@ -45,14 +45,14 @@
         1.0,
         0.684,
         0.52,
-        0.701,
+        0.703,
         0.31
       ],
       [
         0.684,
         1.0,
         0.591,
-        0.629,
+        0.63,
         0.365
       ],
       [
@@ -63,8 +63,8 @@
         0.613
       ],
       [
-        0.701,
-        0.629,
+        0.703,
+        0.63,
         0.426,
         1.0,
         0.282
@@ -80,7 +80,7 @@
     "high_correlation_pairs": [
       {
         "pair": "AI/科技 vs 高端制造",
-        "correlation": 0.701
+        "correlation": 0.703
       }
     ]
   },

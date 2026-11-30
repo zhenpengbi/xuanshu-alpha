@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 19:06",
-  "portfolio_updateTime": "2026-11-29",
+  "updated_at": "2026-11-30 09:21",
+  "portfolio_updateTime": "2026-11-30",
   "funds": [
     {
       "code": "015790",
@@ -95,14 +95,14 @@
       "rank_percentile_ytd": 97.0,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 0.74,
-        "benchmark_annual_pct": 5.36,
-        "alpha_pct": -4.62,
+        "fund_annual_pct": 0.51,
+        "benchmark_annual_pct": "数据缺失",
+        "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
         "period_years": 2.9,
-        "note": ""
+        "note": "基准数据缺失，alpha 无法计算"
       },
-      "alpha_pct": -4.62,
+      "alpha_pct": "数据缺失",
       "holdings_analysis": {
         "status": "数据缺失",
         "top_holdings": []
@@ -188,13 +188,13 @@
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
         "fund_annual_pct": -21.81,
-        "benchmark_annual_pct": 5.36,
-        "alpha_pct": -27.17,
+        "benchmark_annual_pct": "数据缺失",
+        "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
         "period_years": 1.0,
-        "note": ""
+        "note": "基准数据缺失，alpha 无法计算"
       },
-      "alpha_pct": -27.17,
+      "alpha_pct": "数据缺失",
       "holdings_analysis": {
         "status": "数据缺失",
         "top_holdings": []
@@ -202,10 +202,9 @@
       "holdings_rated": [],
       "diagnosis": {
         "action": "建议评估替换",
-        "score": 5,
+        "score": 20,
         "reasons": [
-          "今年以来同类排名 96%（落后同类）",
-          "α=-27.2pt，跑输沪深300较多"
+          "今年以来同类排名 96%（落后同类）"
         ],
         "warnings": [
           "⚠️ 代码 025647 官方名称与持仓标注不符，请核实！官方：平安高端装备混合发起式C，持仓标注：平安高端装备混合C",
