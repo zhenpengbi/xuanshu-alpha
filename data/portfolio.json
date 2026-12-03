@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-02",
+  "updateTime": "2026-12-03",
   "totalAsset": 59347.52,
   "holdings": [
     {
@@ -19,7 +19,7 @@
       "code": "000307",
       "amount": 8330.75,
       "ratio": 14.04,
-      "dailyReturn": -64.6,
+      "dailyReturn": 131.54,
       "holdingReturn": -1168.33,
       "holdingReturnRate": -12.3,
       "totalReturn": -1168.33,
@@ -79,7 +79,7 @@
       "code": "025647",
       "amount": 2533.98,
       "ratio": 4.27,
-      "dailyReturn": 51.01,
+      "dailyReturn": -13.27,
       "holdingReturn": -466.02,
       "holdingReturnRate": -15.53,
       "totalReturn": -466.02,
@@ -103,7 +103,7 @@
       "code": "014881",
       "amount": 1694.33,
       "ratio": 2.85,
-      "dailyReturn": 17.58,
+      "dailyReturn": -13.5,
       "holdingReturn": -180.66,
       "holdingReturnRate": -9.64,
       "totalReturn": -392.61,
@@ -146,5 +146,5 @@
       }
     }
   },
-  "dailyReturn": 152.77
+  "dailyReturn": 253.55
 }

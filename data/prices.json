@@ -2,16 +2,16 @@
   {
     "code": "002963",
     "name": "易方达黄金ETF联接C",
-    "price": 2.452,
-    "change_pct": -0.78,
-    "updated_at": "2026-12-02"
+    "price": 2.4908,
+    "change_pct": 1.58,
+    "updated_at": "2026-12-03"
   },
   {
     "code": "000307",
     "name": "易方达黄金ETF联接A",
-    "price": 2.5333,
-    "change_pct": -0.78,
-    "updated_at": "2026-12-02"
+    "price": 2.5733,
+    "change_pct": 1.58,
+    "updated_at": "2026-12-03"
   },
   {
     "code": "010990",
@@ -44,15 +44,15 @@
   {
     "code": "025647",
     "name": "平安高端装备混合C",
-    "price": 0.821,
-    "change_pct": 2.01,
-    "updated_at": "2026-12-02"
+    "price": 0.8167,
+    "change_pct": -0.52,
+    "updated_at": "2026-12-03"
   },
   {
     "code": "014881",
     "name": "天弘中证机器人ETF联接C",
-    "price": 1.042,
-    "change_pct": 1.04,
-    "updated_at": "2026-12-02"
+    "price": 1.0337,
+    "change_pct": -0.8,
+    "updated_at": "2026-12-03"
   }
 ]
