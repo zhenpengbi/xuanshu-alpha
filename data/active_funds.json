@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 19:08",
-  "portfolio_updateTime": "2026-12-06",
+  "updated_at": "2026-12-07 09:20",
+  "portfolio_updateTime": "2026-12-07",
   "funds": [
     {
       "code": "015790",
@@ -95,7 +95,7 @@
       "rank_percentile_ytd": 96.6,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 2.52,
+        "fund_annual_pct": 2.42,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
