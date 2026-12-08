@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 00:23",
+  "updated_at": "2026-12-08 11:31",
   "signals": [
     {
       "code": "002963",
@@ -85,16 +85,16 @@
       "ma20": 0.435075,
       "macd_hist": 0.00245815,
       "macd_trend": "bullish",
-      "signal": "持有观察",
-      "reason": "RSI偏低(38.2) · MA5<MA20空头 · MACD柱正向；信号中性，持仓观察",
+      "signal": "可加仓",
+      "reason": "RSI偏低(38.2) · MA5<MA20空头 · MACD柱正向；估值适中(score=50)适中，技术信号偏多",
       "buy_score": 2,
       "sell_score": 1,
       "asset_type": "oscillation",
-      "signal_type": "oscillation_hold",
-      "valuation_verdict": "偏贵",
-      "valuation_score": 70,
+      "signal_type": "oscillation_add_mid",
+      "valuation_verdict": "适中",
+      "valuation_score": 50,
       "deviation_pt": 1.5,
-      "action_detail": "华夏中证光伏产业ETF联接A 技术中性(buy=2/sell=1)，估值偏贵(score=70)，仓位偏离+1.5pt，继续持仓观察"
+      "action_detail": "华夏中证光伏产业ETF联接A 技术偏多(buy=2)，估值适中(score=50)，可小仓位介入"
     },
     {
       "code": "015790",
