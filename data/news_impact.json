@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10 01:21",
+  "updated_at": "2026-12-10 14:59",
   "news_date": "2026-12-10",
-  "news_period": "早报",
-  "total_news": 12,
+  "news_period": "早报/晚报",
+  "total_news": 24,
   "items": [
     {
       "code": "002963",
       "name": "易方达黄金ETF联接C",
       "channel": "gold",
       "bullish_count": 0,
-      "bearish_count": 1,
-      "neutral_count": 11,
-      "sentiment_score": -1,
+      "bearish_count": 2,
+      "neutral_count": 22,
+      "sentiment_score": -2,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -21,15 +21,15 @@
           "sentiment": "利空"
         },
         {
+          "title": "现货黄金冲高回落",
+          "time": "晚报 · 黄金",
+          "summary": "现货黄金冲高回落，现报3778.05美元/盎司。",
+          "sentiment": "利空"
+        },
+        {
           "title": "【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
           "time": "早报 · 宏观",
           "summary": "2026年是“十五五”开局之年。外部环境风高浪急，不确定性上升，国内经济发展也面临诸多挑战。以习近平同志为核心的党中央统筹把握中华民族伟大复兴战略全局和世界百年未有之大变局，统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。几乎没有农...",
-          "sentiment": "中性"
-        },
-        {
-          "title": "李强同波兰总理会谈",
-          "time": "早报 · 宏观",
-          "summary": "欢迎仪式后，李强同图斯克举行会谈。李强表示，中波建交77年来，坚持相互尊重、平等相待，务实合作成果丰硕。实践表明，中波关系的本质是互利共赢。今年是中波建立全面战略伙伴关系10周年。习近平主席同总理先生举行会晤，就进一步深化两国关系作出战略指引。中方愿同波方筑牢政治互信，尊重彼此核心利益和重大关...",
           "sentiment": "中性"
         }
       ]
@@ -39,9 +39,9 @@
       "name": "易方达黄金ETF联接A",
       "channel": "gold",
       "bullish_count": 0,
-      "bearish_count": 1,
-      "neutral_count": 11,
-      "sentiment_score": -1,
+      "bearish_count": 2,
+      "neutral_count": 22,
+      "sentiment_score": -2,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -51,15 +51,15 @@
           "sentiment": "利空"
         },
         {
+          "title": "现货黄金冲高回落",
+          "time": "晚报 · 黄金",
+          "summary": "现货黄金冲高回落，现报3778.05美元/盎司。",
+          "sentiment": "利空"
+        },
+        {
           "title": "【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
           "time": "早报 · 宏观",
           "summary": "2026年是“十五五”开局之年。外部环境风高浪急，不确定性上升，国内经济发展也面临诸多挑战。以习近平同志为核心的党中央统筹把握中华民族伟大复兴战略全局和世界百年未有之大变局，统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。几乎没有农...",
-          "sentiment": "中性"
-        },
-        {
-          "title": "李强同波兰总理会谈",
-          "time": "早报 · 宏观",
-          "summary": "欢迎仪式后，李强同图斯克举行会谈。李强表示，中波建交77年来，坚持相互尊重、平等相待，务实合作成果丰硕。实践表明，中波关系的本质是互利共赢。今年是中波建立全面战略伙伴关系10周年。习近平主席同总理先生举行会晤，就进一步深化两国关系作出战略指引。中方愿同波方筑牢政治互信，尊重彼此核心利益和重大关...",
           "sentiment": "中性"
         }
       ]
@@ -68,10 +68,10 @@
       "code": "011840",
       "name": "天弘中证人工智能C",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -87,10 +87,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     },
@@ -98,10 +98,10 @@
       "code": "010990",
       "name": "南方有色金属ETF联接E",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -117,10 +117,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     },
@@ -128,10 +128,10 @@
       "code": "012885",
       "name": "华夏光伏ETF联接A",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -147,10 +147,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     },
@@ -159,9 +159,9 @@
       "name": "纳指100ETF",
       "channel": "nasdaq",
       "bullish_count": 1,
-      "bearish_count": 3,
-      "neutral_count": 8,
-      "sentiment_score": -2,
+      "bearish_count": 5,
+      "neutral_count": 18,
+      "sentiment_score": -4,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -189,9 +189,9 @@
       "name": "标普500ETF",
       "channel": "nasdaq",
       "bullish_count": 1,
-      "bearish_count": 3,
-      "neutral_count": 8,
-      "sentiment_score": -2,
+      "bearish_count": 5,
+      "neutral_count": 18,
+      "sentiment_score": -4,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -218,10 +218,10 @@
       "code": "015790",
       "name": "永赢高端装备混合C",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -237,10 +237,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     },
@@ -248,10 +248,10 @@
       "code": "014881",
       "name": "天弘机器人ETF联接C",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -267,10 +267,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     },
@@ -278,10 +278,10 @@
       "code": "025647",
       "name": "平安高端装备混合C",
       "channel": "ashare",
-      "bullish_count": 2,
+      "bullish_count": 4,
       "bearish_count": 0,
-      "neutral_count": 10,
-      "sentiment_score": 2,
+      "neutral_count": 20,
+      "sentiment_score": 4,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -297,10 +297,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "有色金属期货多品种主力合约跳水",
-          "time": "早报 · A股",
-          "summary": "沪锡主力合约由涨转跌，现报320270元/吨，跌幅0.05%，此前一度涨超2%。沪铝主力合约日内跌超2.00%，现报19635元/吨。现货白银日内跌幅快速扩大至3.00%，现报45.55美元/盎司。",
-          "sentiment": "中性"
+          "title": "中央经济工作会议在北京举行",
+          "time": "晚报 · 宏观",
+          "summary": "中央经济工作会议在北京举行习近平发表重要讲话 李强作总结讲话赵乐际王沪宁蔡奇丁薛祥李希出席会议央视网消息（新闻联播）：中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席...",
+          "sentiment": "利多"
         }
       ]
     }

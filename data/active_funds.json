@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 01:38",
+  "updated_at": "2026-12-10 15:01",
   "portfolio_updateTime": "2026-12-10",
   "funds": [
     {
@@ -16,14 +16,14 @@
       "performance_ranking": [
         {
           "period": "成立以来",
-          "return_pct": -14.67,
+          "return_pct": -14.26,
           "max_dd_pct": 57.62,
           "rank": "4126/6024",
           "percentile": 68.5
         },
         {
           "period": "今年以来",
-          "return_pct": -40.05,
+          "return_pct": -39.76,
           "max_dd_pct": 57.62,
           "rank": "5780/6025",
           "percentile": 95.9
@@ -58,35 +58,35 @@
         },
         {
           "period": "近1月",
-          "return_pct": -12.06,
+          "return_pct": -14.03,
           "max_dd_pct": null,
           "rank": "5641/5722",
           "percentile": 98.6
         },
         {
           "period": "近3月",
-          "return_pct": -17.29,
+          "return_pct": -16.51,
           "max_dd_pct": 28.4,
           "rank": "2985/5636",
           "percentile": 53.0
         },
         {
           "period": "近6月",
-          "return_pct": -38.15,
+          "return_pct": -35.95,
           "max_dd_pct": 50.78,
           "rank": "4570/5439",
           "percentile": 84.0
         },
         {
           "period": "近1年",
-          "return_pct": -19.01,
+          "return_pct": -19.69,
           "max_dd_pct": 57.62,
           "rank": "3580/5002",
           "percentile": 71.6
         },
         {
           "period": "近3年",
-          "return_pct": 9.05,
+          "return_pct": 9.57,
           "max_dd_pct": 57.62,
           "rank": "2408/3893",
           "percentile": 61.9
@@ -95,7 +95,7 @@
       "rank_percentile_ytd": 95.9,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 2.49,
+        "fund_annual_pct": 2.66,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
@@ -136,14 +136,14 @@
       "performance_ranking": [
         {
           "period": "成立以来",
-          "return_pct": -20.59,
+          "return_pct": -19.98,
           "max_dd_pct": 53.47,
           "rank": "4540/6024",
           "percentile": 75.4
         },
         {
           "period": "今年以来",
-          "return_pct": -38.23,
+          "return_pct": -37.75,
           "max_dd_pct": 53.47,
           "rank": "5728/6025",
           "percentile": 95.1
@@ -157,28 +157,28 @@
         },
         {
           "period": "近1月",
-          "return_pct": -7.2,
+          "return_pct": -7.48,
           "max_dd_pct": null,
           "rank": "5114/5722",
           "percentile": 89.4
         },
         {
           "period": "近3月",
-          "return_pct": -21.72,
+          "return_pct": -20.49,
           "max_dd_pct": 30.29,
           "rank": "3835/5636",
           "percentile": 68.0
         },
         {
           "period": "近6月",
-          "return_pct": -37.58,
+          "return_pct": -35.05,
           "max_dd_pct": 49.13,
           "rank": "4532/5439",
           "percentile": 83.3
         },
         {
           "period": "近1年",
-          "return_pct": -24.05,
+          "return_pct": -23.93,
           "max_dd_pct": 53.47,
           "rank": "4069/5002",
           "percentile": 81.3
@@ -187,14 +187,14 @@
       "rank_percentile_ytd": 95.1,
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
-        "fund_annual_pct": -19.55,
-        "benchmark_annual_pct": 5.59,
-        "alpha_pct": -25.14,
+        "fund_annual_pct": -18.91,
+        "benchmark_annual_pct": "数据缺失",
+        "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
         "period_years": 1.1,
-        "note": ""
+        "note": "基准数据缺失，alpha 无法计算"
       },
-      "alpha_pct": -25.14,
+      "alpha_pct": "数据缺失",
       "holdings_analysis": {
         "status": "数据缺失",
         "top_holdings": []
@@ -202,10 +202,9 @@
       "holdings_rated": [],
       "diagnosis": {
         "action": "建议评估替换",
-        "score": 5,
+        "score": 20,
         "reasons": [
-          "今年以来同类排名 95%（落后同类）",
-          "α=-25.1pt，跑输沪深300较多"
+          "今年以来同类排名 95%（落后同类）"
         ],
         "warnings": [
           "⚠️ 代码 025647 官方名称与持仓标注不符，请核实！官方：平安高端装备混合发起式C，持仓标注：平安高端装备混合C",
