@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "start_value": 57347.47,
-  "current_value": 47366.74,
-  "return_pct": -17.4,
+  "current_value": 47145.37,
+  "return_pct": -17.79,
   "series": [
     {
       "date": "2026-09-09",
@@ -239,6 +239,10 @@
     {
       "date": "2026-12-08",
       "value": 47366.74
+    },
+    {
+      "date": "2026-12-09",
+      "value": 47145.37
     }
   ]
 }
