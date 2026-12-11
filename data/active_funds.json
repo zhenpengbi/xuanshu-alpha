@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 15:01",
-  "portfolio_updateTime": "2026-12-10",
+  "updated_at": "2026-12-11 04:16",
+  "portfolio_updateTime": "2026-12-11",
   "funds": [
     {
       "code": "015790",
@@ -12,21 +12,21 @@
       "company": "永赢基金管理有限公司",
       "inception_date": "2022-07-15",
       "name_mismatch": true,
-      "manager_tenure_days": 2106,
+      "manager_tenure_days": 2107,
       "performance_ranking": [
         {
           "period": "成立以来",
           "return_pct": -14.26,
           "max_dd_pct": 57.62,
-          "rank": "4126/6024",
-          "percentile": 68.5
+          "rank": "4165/6034",
+          "percentile": 69.0
         },
         {
           "period": "今年以来",
           "return_pct": -39.76,
           "max_dd_pct": 57.62,
-          "rank": "5780/6025",
-          "percentile": 95.9
+          "rank": "5799/6035",
+          "percentile": 96.1
         },
         {
           "period": "2025",
@@ -60,42 +60,42 @@
           "period": "近1月",
           "return_pct": -14.03,
           "max_dd_pct": null,
-          "rank": "5641/5722",
-          "percentile": 98.6
+          "rank": "5676/5725",
+          "percentile": 99.1
         },
         {
           "period": "近3月",
           "return_pct": -16.51,
           "max_dd_pct": 28.4,
-          "rank": "2985/5636",
-          "percentile": 53.0
+          "rank": "3141/5635",
+          "percentile": 55.7
         },
         {
           "period": "近6月",
           "return_pct": -35.95,
           "max_dd_pct": 50.78,
-          "rank": "4570/5439",
-          "percentile": 84.0
+          "rank": "4553/5438",
+          "percentile": 83.7
         },
         {
           "period": "近1年",
           "return_pct": -19.69,
           "max_dd_pct": 57.62,
-          "rank": "3580/5002",
-          "percentile": 71.6
+          "rank": "3707/5001",
+          "percentile": 74.1
         },
         {
           "period": "近3年",
           "return_pct": 9.57,
           "max_dd_pct": 57.62,
-          "rank": "2408/3893",
-          "percentile": 61.9
+          "rank": "2433/3892",
+          "percentile": 62.5
         }
       ],
-      "rank_percentile_ytd": 95.9,
+      "rank_percentile_ytd": 96.1,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 2.66,
+        "fund_annual_pct": 2.59,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
@@ -132,21 +132,21 @@
       "company": "平安基金管理有限公司",
       "inception_date": "2025-10-30",
       "name_mismatch": true,
-      "manager_tenure_days": 394,
+      "manager_tenure_days": 395,
       "performance_ranking": [
         {
           "period": "成立以来",
           "return_pct": -19.98,
           "max_dd_pct": 53.47,
-          "rank": "4540/6024",
-          "percentile": 75.4
+          "rank": "4558/6034",
+          "percentile": 75.5
         },
         {
           "period": "今年以来",
           "return_pct": -37.75,
           "max_dd_pct": 53.47,
-          "rank": "5728/6025",
-          "percentile": 95.1
+          "rank": "5747/6035",
+          "percentile": 95.2
         },
         {
           "period": "2025",
@@ -159,32 +159,32 @@
           "period": "近1月",
           "return_pct": -7.48,
           "max_dd_pct": null,
-          "rank": "5114/5722",
-          "percentile": 89.4
+          "rank": "5098/5725",
+          "percentile": 89.0
         },
         {
           "period": "近3月",
           "return_pct": -20.49,
           "max_dd_pct": 30.29,
-          "rank": "3835/5636",
-          "percentile": 68.0
+          "rank": "3850/5635",
+          "percentile": 68.3
         },
         {
           "period": "近6月",
           "return_pct": -35.05,
           "max_dd_pct": 49.13,
-          "rank": "4532/5439",
-          "percentile": 83.3
+          "rank": "4493/5438",
+          "percentile": 82.6
         },
         {
           "period": "近1年",
           "return_pct": -23.93,
           "max_dd_pct": 53.47,
-          "rank": "4069/5002",
-          "percentile": 81.3
+          "rank": "4115/5001",
+          "percentile": 82.3
         }
       ],
-      "rank_percentile_ytd": 95.1,
+      "rank_percentile_ytd": 95.2,
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
         "fund_annual_pct": -18.91,
