@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-13 02:38",
+  "updated_at": "2026-12-13 14:03",
   "news_date": "2026-12-13",
-  "news_period": "早报",
-  "total_news": 12,
+  "news_period": "早报/晚报",
+  "total_news": 24,
   "items": [
     {
       "code": "002963",
       "name": "易方达黄金ETF联接C",
       "channel": "gold",
-      "bullish_count": 0,
+      "bullish_count": 1,
       "bearish_count": 0,
-      "neutral_count": 12,
-      "sentiment_score": 0,
-      "sentiment_label": "中性",
+      "neutral_count": 23,
+      "sentiment_score": 1,
+      "sentiment_label": "偏多",
       "top_impact_news": [
+        {
+          "title": "黄金、白银，“过山车”！",
+          "time": "晚报 · 黄金",
+          "summary": "当前，中国央行已经连续 25 个月增持黄金，官方黄金持仓规模继续创历史新高。截至11月末，黄金储备7894万盎司，当月增加64万盎司；10月增加83万盎司，是今年增持最多的一个月。",
+          "sentiment": "利多"
+        },
         {
           "title": "多项举措推动经济持续向新向优向好",
           "time": "早报 · 宏观",
@@ -24,12 +30,6 @@
           "title": "我国北斗产业应用规模持续拓展",
           "time": "早报 · 宏观",
           "summary": "今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位...",
-          "sentiment": "中性"
-        },
-        {
-          "title": "国内联播快讯",
-          "time": "早报 · 宏观",
-          "summary": "《家庭教育发展“十五五”规划》印发全国妇联等18部门近日联合印发《家庭教育发展“十五五”规划》，部署了品德教育筑基等四项行动，提出到2030年，覆盖城乡的家庭教育指导服务体系更加完善，专业化指导服务队伍更加充实。国家防减救灾委办公室 应急管理部部署防范应对低温雨雪冰冻灾害中央气象台预计，今天（...",
           "sentiment": "中性"
         }
       ]
@@ -38,12 +38,18 @@
       "code": "000307",
       "name": "易方达黄金ETF联接A",
       "channel": "gold",
-      "bullish_count": 0,
+      "bullish_count": 1,
       "bearish_count": 0,
-      "neutral_count": 12,
-      "sentiment_score": 0,
-      "sentiment_label": "中性",
+      "neutral_count": 23,
+      "sentiment_score": 1,
+      "sentiment_label": "偏多",
       "top_impact_news": [
+        {
+          "title": "黄金、白银，“过山车”！",
+          "time": "晚报 · 黄金",
+          "summary": "当前，中国央行已经连续 25 个月增持黄金，官方黄金持仓规模继续创历史新高。截至11月末，黄金储备7894万盎司，当月增加64万盎司；10月增加83万盎司，是今年增持最多的一个月。",
+          "sentiment": "利多"
+        },
         {
           "title": "多项举措推动经济持续向新向优向好",
           "time": "早报 · 宏观",
@@ -54,12 +60,6 @@
           "title": "我国北斗产业应用规模持续拓展",
           "time": "早报 · 宏观",
           "summary": "今年以来，我国北斗规模应用持续提速，从看得见的导航，延伸到看不见的守护，成为支撑千行百业的时空底座。最新数据显示，截至今年上半年，我国不含消费类电子的各类型北斗终端设备已接近4200万台（套），同比增长约27%，综合应用渗透率超过90%；上半年国内智能手机出货1.24亿部，超98%支持北斗定位...",
-          "sentiment": "中性"
-        },
-        {
-          "title": "国内联播快讯",
-          "time": "早报 · 宏观",
-          "summary": "《家庭教育发展“十五五”规划》印发全国妇联等18部门近日联合印发《家庭教育发展“十五五”规划》，部署了品德教育筑基等四项行动，提出到2030年，覆盖城乡的家庭教育指导服务体系更加完善，专业化指导服务队伍更加充实。国家防减救灾委办公室 应急管理部部署防范应对低温雨雪冰冻灾害中央气象台预计，今天（...",
           "sentiment": "中性"
         }
       ]
@@ -70,7 +70,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
@@ -100,7 +100,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
@@ -130,7 +130,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
@@ -159,9 +159,9 @@
       "name": "纳指100ETF",
       "channel": "nasdaq",
       "bullish_count": 0,
-      "bearish_count": 2,
-      "neutral_count": 10,
-      "sentiment_score": -2,
+      "bearish_count": 4,
+      "neutral_count": 20,
+      "sentiment_score": -4,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -177,10 +177,10 @@
           "sentiment": "利空"
         },
         {
-          "title": "多项举措推动经济持续向新向优向好",
-          "time": "早报 · 宏观",
-          "summary": "记者今天（12月12日）从国家发展改革委了解到，明年将实施好积极有为的宏观政策，重点围绕扩内需稳就业、促改革惠民生等方面推出多项举措。具体包括，加快培育和激发内需潜力，2027年将扎实推进“两重”建设，加快推进“十五五”规划109项重大工程和“六张网”规划建设，全面系统推进老旧水库改造提升，高...",
-          "sentiment": "中性"
+          "title": "美联储，大消息！",
+          "time": "晚报 · 美股",
+          "summary": "【导读】美联储官员密集表态 大家好，这两天，美联储加息之后，多位官员相继表态。",
+          "sentiment": "利空"
         }
       ]
     },
@@ -189,9 +189,9 @@
       "name": "标普500ETF",
       "channel": "nasdaq",
       "bullish_count": 0,
-      "bearish_count": 2,
-      "neutral_count": 10,
-      "sentiment_score": -2,
+      "bearish_count": 4,
+      "neutral_count": 20,
+      "sentiment_score": -4,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -207,10 +207,10 @@
           "sentiment": "利空"
         },
         {
-          "title": "多项举措推动经济持续向新向优向好",
-          "time": "早报 · 宏观",
-          "summary": "记者今天（12月12日）从国家发展改革委了解到，明年将实施好积极有为的宏观政策，重点围绕扩内需稳就业、促改革惠民生等方面推出多项举措。具体包括，加快培育和激发内需潜力，2027年将扎实推进“两重”建设，加快推进“十五五”规划109项重大工程和“六张网”规划建设，全面系统推进老旧水库改造提升，高...",
-          "sentiment": "中性"
+          "title": "美联储，大消息！",
+          "time": "晚报 · 美股",
+          "summary": "【导读】美联储官员密集表态 大家好，这两天，美联储加息之后，多位官员相继表态。",
+          "sentiment": "利空"
         }
       ]
     },
@@ -220,7 +220,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
@@ -250,7 +250,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
@@ -280,7 +280,7 @@
       "channel": "ashare",
       "bullish_count": 3,
       "bearish_count": 0,
-      "neutral_count": 9,
+      "neutral_count": 21,
       "sentiment_score": 3,
       "sentiment_label": "偏多",
       "top_impact_news": [
