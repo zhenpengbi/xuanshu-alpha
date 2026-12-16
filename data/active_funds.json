@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 19:59",
-  "portfolio_updateTime": "2026-12-15",
+  "updated_at": "2026-12-16 05:01",
+  "portfolio_updateTime": "2026-12-16",
   "funds": [
     {
       "code": "015790",
@@ -18,15 +18,15 @@
           "period": "成立以来",
           "return_pct": -16.09,
           "max_dd_pct": 57.62,
-          "rank": "4279/6056",
-          "percentile": 70.7
+          "rank": "4352/6074",
+          "percentile": 71.6
         },
         {
           "period": "今年以来",
           "return_pct": -41.05,
           "max_dd_pct": 57.62,
-          "rank": "5835/6057",
-          "percentile": 96.3
+          "rank": "5871/6075",
+          "percentile": 96.6
         },
         {
           "period": "2025",
@@ -60,39 +60,39 @@
           "period": "近1月",
           "return_pct": -9.73,
           "max_dd_pct": null,
-          "rank": "5649/5726",
-          "percentile": 98.7
+          "rank": "5667/5726",
+          "percentile": 99.0
         },
         {
           "period": "近3月",
           "return_pct": -16.46,
           "max_dd_pct": 28.4,
-          "rank": "3332/5633",
-          "percentile": 59.2
+          "rank": "3420/5641",
+          "percentile": 60.6
         },
         {
           "period": "近6月",
           "return_pct": -38.78,
           "max_dd_pct": 50.78,
-          "rank": "4644/5436",
-          "percentile": 85.4
+          "rank": "4508/5436",
+          "percentile": 82.9
         },
         {
           "period": "近1年",
           "return_pct": -26.93,
           "max_dd_pct": 57.62,
-          "rank": "4121/4995",
-          "percentile": 82.5
+          "rank": "4393/4995",
+          "percentile": 87.9
         },
         {
           "period": "近3年",
           "return_pct": 8.19,
           "max_dd_pct": 57.62,
-          "rank": "2560/3891",
-          "percentile": 65.8
+          "rank": "2558/3891",
+          "percentile": 65.7
         }
       ],
-      "rank_percentile_ytd": 96.3,
+      "rank_percentile_ytd": 96.6,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
         "fund_annual_pct": 3.58,
@@ -112,7 +112,7 @@
         "action": "建议评估替换",
         "score": 30,
         "reasons": [
-          "今年以来同类排名 96%（落后同类）",
+          "今年以来同类排名 97%（落后同类）",
           "基金经理任职 5.8 年，管理经验相对充分"
         ],
         "warnings": [
