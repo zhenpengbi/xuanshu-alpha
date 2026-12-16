@@ -43,7 +43,7 @@
       "code": "011840",
       "amount": 6254.35,
       "ratio": 10.54,
-      "dailyReturn": 34.86,
+      "dailyReturn": 111.2,
       "holdingReturn": 1006.88,
       "holdingReturnRate": 19.19,
       "totalReturn": 2731.85,
@@ -146,5 +146,5 @@
       }
     }
   },
-  "dailyReturn": 29.72
+  "dailyReturn": 106.06
 }

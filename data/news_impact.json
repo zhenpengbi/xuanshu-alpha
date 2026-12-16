@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16 04:59",
+  "updated_at": "2026-12-16 12:01",
   "news_date": "2026-12-16",
-  "news_period": "早报",
-  "total_news": 12,
+  "news_period": "早报/晚报",
+  "total_news": 24,
   "items": [
     {
       "code": "002963",
@@ -10,7 +10,7 @@
       "channel": "gold",
       "bullish_count": 0,
       "bearish_count": 0,
-      "neutral_count": 12,
+      "neutral_count": 24,
       "sentiment_score": 0,
       "sentiment_label": "中性",
       "top_impact_news": [
@@ -40,7 +40,7 @@
       "channel": "gold",
       "bullish_count": 0,
       "bearish_count": 0,
-      "neutral_count": 12,
+      "neutral_count": 24,
       "sentiment_score": 0,
       "sentiment_label": "中性",
       "top_impact_news": [
@@ -68,10 +68,10 @@
       "code": "011840",
       "name": "天弘中证人工智能C",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -98,10 +98,10 @@
       "code": "010990",
       "name": "南方有色金属ETF联接E",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -128,10 +128,10 @@
       "code": "012885",
       "name": "华夏光伏ETF联接A",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -159,9 +159,9 @@
       "name": "纳指100ETF",
       "channel": "nasdaq",
       "bullish_count": 0,
-      "bearish_count": 1,
-      "neutral_count": 11,
-      "sentiment_score": -1,
+      "bearish_count": 3,
+      "neutral_count": 21,
+      "sentiment_score": -3,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -171,16 +171,16 @@
           "sentiment": "利空"
         },
         {
-          "title": "习近平会见法国总统",
-          "time": "早报 · 宏观",
-          "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。习近平指出，中法关系经受国际风云变幻考验，为促进大国良性互动、维护世界和平发挥了重要作用。中方历来重视法国重要地位，愿同法方秉持独立自主、相互理解、高瞻远瞩、互利共赢的“中法精神”，推动中法关系持续稳健发...",
-          "sentiment": "中性"
+          "title": "人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零",
+          "time": "晚报 · A股",
+          "summary": "MSCI全球指数8月份时年内涨幅一度超过14%，如今只需再跌不到1%，今年涨幅就将全部归零，标普500指数年内涨幅同样几乎回吐殆尽。最初市场出于对AI支出和估值过高的担忧而下跌，如今对AI交易整体进行重新审视。随着借贷成本上升，投资者开始质疑AI投资的潜在回报，以及大规模基础设施建设将如何获得融资",
+          "sentiment": "利空"
         },
         {
-          "title": "习近平会见英国首相",
-          "time": "早报 · 宏观",
-          "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。习近平指出，相互尊重是大国良性互动的基石。历史经验表明，中英两国在相互尊重基础上推进互利合作最符合双方共同利益。明年是中英建立大使级外交关系55周年，双方要以此为契机，乘势而上，加强战略互信，深化互利合作...",
-          "sentiment": "中性"
+          "title": "市场押注美联储继续加息",
+          "time": "晚报 · 美股",
+          "summary": "芝加哥商品交易所美联储观察工具显示，截至北京时间16日上午9点，市场预计美联储明年1月维持利率不变的概率为18.5%，加息25个基点的概率为81.5%；到明年3月，市场预计美联储维持利率不变的概率仅为6.3%，累计加息25个基点的概率为40%，累计加息50个基点的概率为53.7%。",
+          "sentiment": "利空"
         }
       ]
     },
@@ -189,9 +189,9 @@
       "name": "标普500ETF",
       "channel": "nasdaq",
       "bullish_count": 0,
-      "bearish_count": 1,
-      "neutral_count": 11,
-      "sentiment_score": -1,
+      "bearish_count": 3,
+      "neutral_count": 21,
+      "sentiment_score": -3,
       "sentiment_label": "偏空",
       "top_impact_news": [
         {
@@ -201,16 +201,16 @@
           "sentiment": "利空"
         },
         {
-          "title": "习近平会见法国总统",
-          "time": "早报 · 宏观",
-          "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。习近平指出，中法关系经受国际风云变幻考验，为促进大国良性互动、维护世界和平发挥了重要作用。中方历来重视法国重要地位，愿同法方秉持独立自主、相互理解、高瞻远瞩、互利共赢的“中法精神”，推动中法关系持续稳健发...",
-          "sentiment": "中性"
+          "title": "人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零",
+          "time": "晚报 · A股",
+          "summary": "MSCI全球指数8月份时年内涨幅一度超过14%，如今只需再跌不到1%，今年涨幅就将全部归零，标普500指数年内涨幅同样几乎回吐殆尽。最初市场出于对AI支出和估值过高的担忧而下跌，如今对AI交易整体进行重新审视。随着借贷成本上升，投资者开始质疑AI投资的潜在回报，以及大规模基础设施建设将如何获得融资",
+          "sentiment": "利空"
         },
         {
-          "title": "习近平会见英国首相",
-          "time": "早报 · 宏观",
-          "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。习近平指出，相互尊重是大国良性互动的基石。历史经验表明，中英两国在相互尊重基础上推进互利合作最符合双方共同利益。明年是中英建立大使级外交关系55周年，双方要以此为契机，乘势而上，加强战略互信，深化互利合作...",
-          "sentiment": "中性"
+          "title": "市场押注美联储继续加息",
+          "time": "晚报 · 美股",
+          "summary": "芝加哥商品交易所美联储观察工具显示，截至北京时间16日上午9点，市场预计美联储明年1月维持利率不变的概率为18.5%，加息25个基点的概率为81.5%；到明年3月，市场预计美联储维持利率不变的概率仅为6.3%，累计加息25个基点的概率为40%，累计加息50个基点的概率为53.7%。",
+          "sentiment": "利空"
         }
       ]
     },
@@ -218,10 +218,10 @@
       "code": "015790",
       "name": "永赢高端装备混合C",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -248,10 +248,10 @@
       "code": "014881",
       "name": "天弘机器人ETF联接C",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {
@@ -278,10 +278,10 @@
       "code": "025647",
       "name": "平安高端装备混合C",
       "channel": "ashare",
-      "bullish_count": 3,
+      "bullish_count": 5,
       "bearish_count": 0,
-      "neutral_count": 9,
-      "sentiment_score": 3,
+      "neutral_count": 19,
+      "sentiment_score": 5,
       "sentiment_label": "偏多",
       "top_impact_news": [
         {

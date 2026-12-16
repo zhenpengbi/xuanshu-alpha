@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 04:58",
+  "updated_at": "2026-12-16 12:00",
   "indicators": [
     {
       "code": "002963",
@@ -49,16 +49,16 @@
     {
       "code": "011840",
       "name": "天弘中证人工智能主题ETF联接C",
-      "rsi14": 47.52,
-      "ma5": 1.3992,
-      "ma20": 1.379695,
-      "prev_ma5": 1.4048,
-      "prev_ma20": 1.377205,
-      "macd_dif": -0.01039588,
-      "macd_dea": -0.01434434,
-      "macd_hist": 0.00789691,
+      "rsi14": 50.4,
+      "ma5": 1.39806,
+      "ma20": 1.382525,
+      "prev_ma5": 1.3992,
+      "prev_ma20": 1.379695,
+      "macd_dif": -0.00864399,
+      "macd_dea": -0.01313351,
+      "macd_hist": 0.00897904,
       "macd_trend": "bullish",
-      "latest_price": 1.3892,
+      "latest_price": 1.4139,
       "prices_used": 60
     },
     {
