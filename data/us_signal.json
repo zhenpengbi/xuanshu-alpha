@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19 23:45",
+  "date": "2026-12-20 13:49",
   "data_source": "akshare",
   "url": "",
   "qqq_score": 43,
@@ -9,7 +9,7 @@
   "qqq_macro": 0,
   "qqq_senti": 0,
   "qqq_val": 0,
-  "spy_score": 31,
+  "spy_score": 34,
   "spy_signal": "减仓信号",
   "spy_emoji": "🔴",
   "spy_tech": 0,
@@ -24,9 +24,9 @@
     "senti_VIX5日变化": "5日+0.00%（得分 2/5）"
   },
   "spy_score_detail": {
-    "tech_趋势MA20vsMA60": "MA20=718.1, MA60=746.7（得分 0/12）",
-    "tech_RSI(14)": "RSI=51.5（得分 5/10）",
-    "tech_布林带%B": "%B=0.30（得分 3/10）",
+    "tech_趋势MA20vsMA60": "MA20=715.9, MA60=744.4（得分 0/12）",
+    "tech_RSI(14)": "RSI=52.4（得分 6/10）",
+    "tech_布林带%B": "%B=0.37（得分 4/10）",
     "macro_VIX2年分位": "VIX=0.0, 分位=0%（得分 8/8）",
     "senti_VIX5日变化": "5日+0.00%（得分 2/5）"
   },
@@ -51,11 +51,11 @@
   "qqq_ma20": 648.34,
   "qqq_ma60": 689.64,
   "spy_price": 727.39,
-  "spy_pct_1w": 3.13,
-  "spy_pct_1m": -0.69,
-  "spy_pct_3m": -3.29,
-  "spy_52wh": 779.09,
-  "spy_52wl": 485.31,
-  "spy_ma20": 718.1,
-  "spy_ma60": 746.71
+  "spy_pct_1w": 3.48,
+  "spy_pct_1m": -0.37,
+  "spy_pct_3m": -2.99,
+  "spy_52wh": 776.75,
+  "spy_52wl": 482.97,
+  "spy_ma20": 715.88,
+  "spy_ma60": 744.42
 }
