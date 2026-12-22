@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 20:06",
+  "updated_at": "2026-12-22 07:13",
   "signals": [
     {
       "code": "002963",
@@ -91,10 +91,10 @@
       "sell_score": 1,
       "asset_type": "oscillation",
       "signal_type": "oscillation_hold",
-      "valuation_verdict": "适中",
-      "valuation_score": 50,
+      "valuation_verdict": "偏贵",
+      "valuation_score": 70,
       "deviation_pt": 1.5,
-      "action_detail": "华夏中证光伏产业ETF联接A 技术中性(buy=1/sell=1)，估值适中(score=50)，仓位偏离+1.5pt，继续持仓观察"
+      "action_detail": "华夏中证光伏产业ETF联接A 技术中性(buy=1/sell=1)，估值偏贵(score=70)，仓位偏离+1.5pt，继续持仓观察"
     },
     {
       "code": "015790",
