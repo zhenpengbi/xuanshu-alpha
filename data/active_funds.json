@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 17:55",
-  "portfolio_updateTime": "2026-12-22",
+  "updated_at": "2026-12-23 07:57",
+  "portfolio_updateTime": "2026-12-23",
   "funds": [
     {
       "code": "015790",
@@ -12,20 +12,20 @@
       "company": "永赢基金管理有限公司",
       "inception_date": "2022-07-15",
       "name_mismatch": true,
-      "manager_tenure_days": 2118,
+      "manager_tenure_days": 2119,
       "performance_ranking": [
         {
           "period": "成立以来",
           "return_pct": -17.02,
           "max_dd_pct": 57.62,
-          "rank": "4358/6186",
-          "percentile": 70.4
+          "rank": "4472/6201",
+          "percentile": 72.1
         },
         {
           "period": "今年以来",
           "return_pct": -41.7,
           "max_dd_pct": 57.62,
-          "rank": "5962/6187",
+          "rank": "5979/6202",
           "percentile": 96.4
         },
         {
@@ -60,36 +60,36 @@
           "period": "近1月",
           "return_pct": 10.91,
           "max_dd_pct": null,
-          "rank": "529/5742",
-          "percentile": 9.2
+          "rank": "475/5742",
+          "percentile": 8.3
         },
         {
           "period": "近3月",
           "return_pct": -20.1,
-          "max_dd_pct": 28.4,
-          "rank": "3250/5642",
-          "percentile": 57.6
+          "max_dd_pct": 28.02,
+          "rank": "3377/5646",
+          "percentile": 59.8
         },
         {
           "period": "近6月",
           "return_pct": -40.3,
           "max_dd_pct": 50.78,
-          "rank": "4313/5457",
-          "percentile": 79.0
+          "rank": "4154/5457",
+          "percentile": 76.1
         },
         {
           "period": "近1年",
           "return_pct": -29.48,
           "max_dd_pct": 57.62,
-          "rank": "4401/5005",
-          "percentile": 87.9
+          "rank": "4385/5005",
+          "percentile": 87.6
         },
         {
           "period": "近3年",
           "return_pct": 11.35,
           "max_dd_pct": 57.62,
-          "rank": "2313/3897",
-          "percentile": 59.4
+          "rank": "2482/3899",
+          "percentile": 63.7
         }
       ],
       "rank_percentile_ytd": 96.4,
@@ -132,21 +132,21 @@
       "company": "平安基金管理有限公司",
       "inception_date": "2025-10-30",
       "name_mismatch": true,
-      "manager_tenure_days": 406,
+      "manager_tenure_days": 407,
       "performance_ranking": [
         {
           "period": "成立以来",
           "return_pct": -22.47,
           "max_dd_pct": 53.47,
-          "rank": "4793/6186",
-          "percentile": 77.5
+          "rank": "4840/6201",
+          "percentile": 78.1
         },
         {
           "period": "今年以来",
           "return_pct": -39.69,
           "max_dd_pct": 53.47,
-          "rank": "5915/6187",
-          "percentile": 95.6
+          "rank": "5917/6202",
+          "percentile": 95.4
         },
         {
           "period": "2025",
@@ -159,32 +159,32 @@
           "period": "近1月",
           "return_pct": 6.51,
           "max_dd_pct": null,
-          "rank": "1699/5742",
-          "percentile": 29.6
+          "rank": "1612/5742",
+          "percentile": 28.1
         },
         {
           "period": "近3月",
           "return_pct": -24.76,
-          "max_dd_pct": 30.29,
-          "rank": "4063/5642",
-          "percentile": 72.0
+          "max_dd_pct": 29.92,
+          "rank": "4012/5646",
+          "percentile": 71.1
         },
         {
           "period": "近6月",
           "return_pct": -39.96,
           "max_dd_pct": 49.13,
-          "rank": "4406/5457",
-          "percentile": 80.7
+          "rank": "4120/5457",
+          "percentile": 75.5
         },
         {
           "period": "近1年",
           "return_pct": -31.46,
           "max_dd_pct": 53.47,
-          "rank": "4569/5005",
-          "percentile": 91.3
+          "rank": "4508/5005",
+          "percentile": 90.1
         }
       ],
-      "rank_percentile_ytd": 95.6,
+      "rank_percentile_ytd": 95.4,
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
         "fund_annual_pct": -20.74,
@@ -204,7 +204,7 @@
         "action": "建议评估替换",
         "score": 20,
         "reasons": [
-          "今年以来同类排名 96%（落后同类）"
+          "今年以来同类排名 95%（落后同类）"
         ],
         "warnings": [
           "⚠️ 代码 025647 官方名称与持仓标注不符，请核实！官方：平安高端装备混合发起式C，持仓标注：平安高端装备混合C",
