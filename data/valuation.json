@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "valuations": [
     {
       "category": "AI/科技",
@@ -27,7 +27,7 @@
       "category": "光伏/新能源",
       "index_name": "中证新能源(931151)",
       "current_pe": 29.14,
-      "pe_pct_5y": 65.3,
+      "pe_pct_5y": 65.4,
       "current_pb": null,
       "pb_pct_5y": null,
       "verdict": "适中",
@@ -48,7 +48,7 @@
     {
       "category": "纳指100",
       "index_name": "纳斯达克100(NDX/QQQ)",
-      "current_pe": 25.59,
+      "current_pe": 25.57,
       "pe_pct_5y": 45.0,
       "current_pb": null,
       "pb_pct_5y": null,
@@ -59,7 +59,7 @@
     {
       "category": "标普500",
       "index_name": "标普500(SPX/SPY)",
-      "current_pe": 22.44,
+      "current_pe": 22.46,
       "pe_pct_5y": 45.0,
       "current_pb": null,
       "pb_pct_5y": null,
