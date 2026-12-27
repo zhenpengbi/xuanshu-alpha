@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 16:50",
-  "portfolio_updateTime": "2026-12-26",
+  "updated_at": "2026-12-27 17:20",
+  "portfolio_updateTime": "2026-12-27",
   "funds": [
     {
       "code": "015790",
@@ -12,7 +12,7 @@
       "company": "永赢基金管理有限公司",
       "inception_date": "2022-07-15",
       "name_mismatch": true,
-      "manager_tenure_days": 2122,
+      "manager_tenure_days": 2123,
       "performance_ranking": [
         {
           "period": "成立以来",
@@ -95,14 +95,14 @@
       "rank_percentile_ytd": 96.9,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 1.93,
-        "benchmark_annual_pct": "数据缺失",
-        "alpha_pct": "数据缺失",
+        "fund_annual_pct": 1.39,
+        "benchmark_annual_pct": 4.76,
+        "alpha_pct": -3.37,
         "benchmark": "沪深300",
         "period_years": 2.9,
-        "note": "基准数据缺失，alpha 无法计算"
+        "note": ""
       },
-      "alpha_pct": "数据缺失",
+      "alpha_pct": -3.37,
       "holdings_analysis": {
         "status": "数据缺失",
         "top_holdings": []
@@ -132,7 +132,7 @@
       "company": "平安基金管理有限公司",
       "inception_date": "2025-10-30",
       "name_mismatch": true,
-      "manager_tenure_days": 410,
+      "manager_tenure_days": 411,
       "performance_ranking": [
         {
           "period": "成立以来",
