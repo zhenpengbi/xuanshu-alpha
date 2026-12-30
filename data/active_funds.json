@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:54",
+  "updated_at": "2026-12-30 23:53",
   "portfolio_updateTime": "2026-12-30",
   "funds": [
     {
@@ -12,18 +12,18 @@
       "company": "永赢基金管理有限公司",
       "inception_date": "2022-07-15",
       "name_mismatch": true,
-      "manager_tenure_days": 2126,
+      "manager_tenure_days": 2127,
       "performance_ranking": [
         {
           "period": "成立以来",
-          "return_pct": -21.27,
+          "return_pct": -22.84,
           "max_dd_pct": 57.62,
           "rank": "4686/6238",
           "percentile": 75.1
         },
         {
           "period": "今年以来",
-          "return_pct": -44.69,
+          "return_pct": -45.79,
           "max_dd_pct": 57.62,
           "rank": "6050/6239",
           "percentile": 97.0
@@ -58,21 +58,21 @@
         },
         {
           "period": "近1月",
-          "return_pct": -4.16,
+          "return_pct": -6.07,
           "max_dd_pct": null,
           "rank": "4257/5752",
           "percentile": 74.0
         },
         {
           "period": "近3月",
-          "return_pct": -19.03,
+          "return_pct": -20.64,
           "max_dd_pct": 25.04,
           "rank": "3494/5651",
           "percentile": 61.8
         },
         {
           "period": "近6月",
-          "return_pct": -44.64,
+          "return_pct": -45.75,
           "max_dd_pct": 50.78,
           "rank": "4386/5463",
           "percentile": 80.3
@@ -86,7 +86,7 @@
         },
         {
           "period": "近3年",
-          "return_pct": 2.34,
+          "return_pct": 0.3,
           "max_dd_pct": 57.62,
           "rank": "2682/3911",
           "percentile": 68.6
@@ -95,7 +95,7 @@
       "rank_percentile_ytd": 97.0,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 0.8,
+        "fund_annual_pct": 0.1,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
@@ -132,21 +132,21 @@
       "company": "平安基金管理有限公司",
       "inception_date": "2025-10-30",
       "name_mismatch": true,
-      "manager_tenure_days": 414,
+      "manager_tenure_days": 415,
       "performance_ranking": [
         {
           "period": "成立以来",
-          "return_pct": -23.91,
+          "return_pct": -24.72,
           "max_dd_pct": 53.47,
-          "rank": "4861/6238",
-          "percentile": 77.9
+          "rank": "4912/6257",
+          "percentile": 78.5
         },
         {
           "period": "今年以来",
-          "return_pct": -40.81,
+          "return_pct": -41.44,
           "max_dd_pct": 53.47,
-          "rank": "5918/6239",
-          "percentile": 94.9
+          "rank": "5948/6258",
+          "percentile": 95.0
         },
         {
           "period": "2025",
@@ -157,37 +157,37 @@
         },
         {
           "period": "近1月",
-          "return_pct": -2.02,
+          "return_pct": -3.06,
           "max_dd_pct": null,
-          "rank": "3405/5752",
-          "percentile": 59.2
+          "rank": "3824/5757",
+          "percentile": 66.4
         },
         {
           "period": "近3月",
-          "return_pct": -21.58,
+          "return_pct": -22.42,
           "max_dd_pct": 25.47,
-          "rank": "3891/5651",
-          "percentile": 68.9
+          "rank": "3961/5651",
+          "percentile": 70.1
         },
         {
           "period": "近6月",
-          "return_pct": -44.1,
+          "return_pct": -44.7,
           "max_dd_pct": 49.13,
-          "rank": "4339/5463",
-          "percentile": 79.4
+          "rank": "4382/5463",
+          "percentile": 80.2
         },
         {
           "period": "近1年",
-          "return_pct": -39.05,
+          "return_pct": -38.8,
           "max_dd_pct": 53.47,
-          "rank": "4714/5024",
-          "percentile": 93.8
+          "rank": "4706/5038",
+          "percentile": 93.4
         }
       ],
-      "rank_percentile_ytd": 94.9,
+      "rank_percentile_ytd": 95.0,
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
-        "fund_annual_pct": -21.73,
+        "fund_annual_pct": -22.41,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
