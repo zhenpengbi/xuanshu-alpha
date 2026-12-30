@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 18:40",
-  "portfolio_updateTime": "2026-12-29",
+  "updated_at": "2026-12-30 07:54",
+  "portfolio_updateTime": "2026-12-30",
   "funds": [
     {
       "code": "015790",
@@ -18,14 +18,14 @@
           "period": "成立以来",
           "return_pct": -21.27,
           "max_dd_pct": 57.62,
-          "rank": "4741/6237",
-          "percentile": 76.0
+          "rank": "4686/6238",
+          "percentile": 75.1
         },
         {
           "period": "今年以来",
           "return_pct": -44.69,
           "max_dd_pct": 57.62,
-          "rank": "6050/6238",
+          "rank": "6050/6239",
           "percentile": 97.0
         },
         {
@@ -60,36 +60,36 @@
           "period": "近1月",
           "return_pct": -4.16,
           "max_dd_pct": null,
-          "rank": "4523/5756",
-          "percentile": 78.6
+          "rank": "4257/5752",
+          "percentile": 74.0
         },
         {
           "period": "近3月",
           "return_pct": -19.03,
           "max_dd_pct": 25.04,
-          "rank": "3774/5645",
-          "percentile": 66.9
+          "rank": "3494/5651",
+          "percentile": 61.8
         },
         {
           "period": "近6月",
           "return_pct": -44.64,
           "max_dd_pct": 50.78,
-          "rank": "4482/5466",
-          "percentile": 82.0
+          "rank": "4386/5463",
+          "percentile": 80.3
         },
         {
           "period": "近1年",
           "return_pct": -42.25,
           "max_dd_pct": 57.62,
-          "rank": "4792/5025",
-          "percentile": 95.4
+          "rank": "4805/5024",
+          "percentile": 95.6
         },
         {
           "period": "近3年",
           "return_pct": 2.34,
           "max_dd_pct": 57.62,
-          "rank": "2677/3910",
-          "percentile": 68.5
+          "rank": "2682/3911",
+          "percentile": 68.6
         }
       ],
       "rank_percentile_ytd": 97.0,
@@ -138,15 +138,15 @@
           "period": "成立以来",
           "return_pct": -23.91,
           "max_dd_pct": 53.47,
-          "rank": "4853/6237",
-          "percentile": 77.8
+          "rank": "4861/6238",
+          "percentile": 77.9
         },
         {
           "period": "今年以来",
           "return_pct": -40.81,
           "max_dd_pct": 53.47,
-          "rank": "5924/6238",
-          "percentile": 95.0
+          "rank": "5918/6239",
+          "percentile": 94.9
         },
         {
           "period": "2025",
@@ -159,32 +159,32 @@
           "period": "近1月",
           "return_pct": -2.02,
           "max_dd_pct": null,
-          "rank": "3463/5756",
-          "percentile": 60.2
+          "rank": "3405/5752",
+          "percentile": 59.2
         },
         {
           "period": "近3月",
           "return_pct": -21.58,
-          "max_dd_pct": 25.67,
-          "rank": "3972/5645",
-          "percentile": 70.4
+          "max_dd_pct": 25.47,
+          "rank": "3891/5651",
+          "percentile": 68.9
         },
         {
           "period": "近6月",
           "return_pct": -44.1,
           "max_dd_pct": 49.13,
-          "rank": "4372/5466",
-          "percentile": 80.0
+          "rank": "4339/5463",
+          "percentile": 79.4
         },
         {
           "period": "近1年",
           "return_pct": -39.05,
           "max_dd_pct": 53.47,
-          "rank": "4676/5025",
-          "percentile": 93.1
+          "rank": "4714/5024",
+          "percentile": 93.8
         }
       ],
-      "rank_percentile_ytd": 95.0,
+      "rank_percentile_ytd": 94.9,
       "max_drawdown_pct": 53.47,
       "alpha_analysis": {
         "fund_annual_pct": -21.73,
