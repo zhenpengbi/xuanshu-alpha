@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "valuations": [
     {
       "category": "AI/科技",
@@ -38,12 +38,12 @@
       "category": "高端制造",
       "index_name": "中证高端装备(399377)",
       "current_pe": null,
-      "pe_pct_5y": 72.3,
+      "pe_pct_5y": null,
       "current_pb": null,
       "pb_pct_5y": null,
-      "verdict": "偏贵",
-      "verdict_score": 70,
-      "pe_note": "价格5年分位(无PE历史)"
+      "verdict": "数据缺失",
+      "verdict_score": 50,
+      "pe_note": null
     },
     {
       "category": "纳指100",

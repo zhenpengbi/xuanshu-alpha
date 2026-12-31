@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 23:53",
-  "portfolio_updateTime": "2026-12-30",
+  "updated_at": "2026-12-31 08:10",
+  "portfolio_updateTime": "2026-12-31",
   "funds": [
     {
       "code": "015790",
@@ -18,15 +18,15 @@
           "period": "成立以来",
           "return_pct": -22.84,
           "max_dd_pct": 57.62,
-          "rank": "4686/6238",
-          "percentile": 75.1
+          "rank": "4810/6257",
+          "percentile": 76.9
         },
         {
           "period": "今年以来",
           "return_pct": -45.79,
           "max_dd_pct": 57.62,
-          "rank": "6050/6239",
-          "percentile": 97.0
+          "rank": "6081/6258",
+          "percentile": 97.2
         },
         {
           "period": "2025",
@@ -60,42 +60,42 @@
           "period": "近1月",
           "return_pct": -6.07,
           "max_dd_pct": null,
-          "rank": "4257/5752",
-          "percentile": 74.0
+          "rank": "4680/5757",
+          "percentile": 81.3
         },
         {
           "period": "近3月",
           "return_pct": -20.64,
           "max_dd_pct": 25.04,
-          "rank": "3494/5651",
-          "percentile": 61.8
+          "rank": "3729/5651",
+          "percentile": 66.0
         },
         {
           "period": "近6月",
           "return_pct": -45.75,
           "max_dd_pct": 50.78,
-          "rank": "4386/5463",
-          "percentile": 80.3
+          "rank": "4473/5463",
+          "percentile": 81.9
         },
         {
           "period": "近1年",
           "return_pct": -42.25,
           "max_dd_pct": 57.62,
-          "rank": "4805/5024",
-          "percentile": 95.6
+          "rank": "4808/5038",
+          "percentile": 95.4
         },
         {
           "period": "近3年",
           "return_pct": 0.3,
           "max_dd_pct": 57.62,
-          "rank": "2682/3911",
-          "percentile": 68.6
+          "rank": "2780/3911",
+          "percentile": 71.1
         }
       ],
-      "rank_percentile_ytd": 97.0,
+      "rank_percentile_ytd": 97.2,
       "max_drawdown_pct": 57.62,
       "alpha_analysis": {
-        "fund_annual_pct": 0.1,
+        "fund_annual_pct": 0.33,
         "benchmark_annual_pct": "数据缺失",
         "alpha_pct": "数据缺失",
         "benchmark": "沪深300",
@@ -165,7 +165,7 @@
         {
           "period": "近3月",
           "return_pct": -22.42,
-          "max_dd_pct": 25.47,
+          "max_dd_pct": 24.69,
           "rank": "3961/5651",
           "percentile": 70.1
         },
